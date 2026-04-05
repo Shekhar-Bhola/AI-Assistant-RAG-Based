@@ -1,0 +1,14 @@
+nohup: ignoring input
+
+> chatbot-ui@2.0.0 start
+> next start
+
+   ▲ Next.js 14.1.0
+   - Local:        http://localhost:3000
+
+[Error: ENOENT: no such file or directory, open '/data/ai-platform/ui/.next/BUILD_ID'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/data/ai-platform/ui/.next/BUILD_ID'
+}

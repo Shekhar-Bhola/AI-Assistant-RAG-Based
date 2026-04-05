@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pymongo
+qdrant-client
+sentence-transformers
+pypdf
+requests
+redis
+python-multipart

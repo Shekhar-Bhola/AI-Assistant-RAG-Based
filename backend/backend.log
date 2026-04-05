@@ -1,0 +1,878 @@
+nohup: ignoring input
+INFO:root:MongoDB connected
+INFO:httpx:HTTP Request: GET http://80.225.197.174:6333 "HTTP/1.1 200 OK"
+INFO:root:Qdrant connected (URL mode)
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: cpu
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: BAAI/bge-small-en
+INFO:sentence_transformers.cross_encoder.CrossEncoder:Use pytorch device: cpu
+INFO:root:Reranker loaded
+INFO:     Started server process [2390278]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     223.233.81.4:17665 - "OPTIONS /login HTTP/1.1" 200 OK
+INFO:     223.233.81.4:17665 - "POST /login HTTP/1.1" 200 OK
+INFO:     223.233.81.4:17665 - "GET /history/adminid HTTP/1.1" 200 OK
+INFO:     223.233.81.4:30241 - "OPTIONS /v1/chat/completions HTTP/1.1" 200 OK
+INFO:root:USER_ID RECEIVED: adminid
+INFO:     223.233.81.4:30241 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 59.21it/s]
+INFO:httpx:HTTP Request: POST http://80.225.197.174:6333/collections/company_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:root:USER_ID RECEIVED: adminid
+INFO:     223.233.81.4:9071 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 32.12it/s]
+INFO:httpx:HTTP Request: POST http://80.225.197.174:6333/collections/company_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:     198.235.24.143:57810 - "GET /metrics HTTP/1.1" 404 Not Found
+INFO:     204.76.203.215:44408 - "GET /../../../../../../etc/passwd HTTP/1.1" 404 Not Found
+INFO:     205.210.31.18:58902 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.79.207.252:35150 - "GET / HTTP/1.1" 404 Not Found
+INFO:     205.210.31.133:60354 - "GET / HTTP/1.1" 404 Not Found
+INFO:     69.164.217.74:38973 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.79.207.111:53551 - "GET / HTTP/1.1" 404 Not Found
+INFO:     223.233.81.143:4897 - "OPTIONS /login HTTP/1.1" 200 OK
+INFO:     223.233.81.143:4897 - "POST /login HTTP/1.1" 200 OK
+INFO:     223.233.81.143:4897 - "GET /history/adminid HTTP/1.1" 200 OK
+INFO:     223.233.81.143:14920 - "OPTIONS /v1/chat/completions HTTP/1.1" 200 OK
+INFO:root:USER_ID RECEIVED: adminid
+INFO:     223.233.81.143:14920 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 133.30it/s]
+INFO:httpx:HTTP Request: POST http://80.225.197.174:6333/collections/company_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:     45.79.172.21:2808 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.79.128.205:51984 - "GET / HTTP/1.1" 404 Not Found
+INFO:     192.155.90.118:39884 - "GET / HTTP/1.1" 404 Not Found
+INFO:     216.238.116.95:56636 - "GET / HTTP/1.1" 404 Not Found
+INFO:     146.190.125.154:60168 - "GET / HTTP/1.1" 404 Not Found
+INFO:     146.190.125.154:60170 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     66.132.172.96:31660 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.96:16132 - "GET / HTTP/1.1" 404 Not Found
+INFO:     66.132.172.96:16138 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.96:57370 - "GET /security.txt HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     20.14.73.1:46680 - "GET / HTTP/1.1" 404 Not Found
+INFO:     205.210.31.153:60150 - "GET / HTTP/1.1" 404 Not Found
+INFO:     198.235.24.232:57434 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     205.210.31.151:60268 - "GET /metrics HTTP/1.1" 404 Not Found
+INFO:     18.97.19.239:50232 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     103.218.241.7:38342 - "GET / HTTP/1.1" 404 Not Found
+INFO:     103.218.241.7:38368 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     103.218.241.7:38414 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     103.218.241.7:38412 - "GET /robots.txt HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     94.231.206.159:46417 - "GET / HTTP/1.1" 404 Not Found
+INFO:     94.231.206.134:33257 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     18.218.118.203:51164 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     18.218.118.203:33402 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     194.164.107.6:36994 - "GET / HTTP/1.1" 404 Not Found
+INFO:     194.164.107.6:45824 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     5.187.35.142:12518 - "GET /../../../../../../etc/passwd HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     139.162.119.196:48784 - "GET / HTTP/1.0" 404 Not Found
+INFO:     139.162.119.196:48866 - "GET /nice%20ports%2C/Trinity.txt.bak HTTP/1.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     139.162.119.196:48904 - "OPTIONS / HTTP/1.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     139.162.119.196:57804 - "GET /cgi-mod/header_logo.cgi?size=big HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:57816 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:57782 - "GET http%3A//www.google.com HTTP/1.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     139.162.119.196:57766 - "GET / HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:57788 - "POST /sdk HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:57850 - "GET /nmaplowercheck1774862725 HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:57836 - "GET /rest/applinks/1.0/manifest HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:57868 - "GET /dniapi/userInfos HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:57884 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:57894 - "GET /confluence/rest/applinks/1.0/manifest HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:57892 - "HEAD http%3A//www.google.com HTTP/1.0" 404 Not Found
+INFO:     139.162.119.196:57898 - "GET /HNAP1 HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:57938 - "GET /dana-na/nc/nc_gina_ver.txt HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:57926 - "GET /%2BCSCOE%2B/logon.html HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:57950 - "GET /user HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:57908 - "GET /api/v2/about HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:57914 - "GET /webui HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:57976 - "GET /login.php HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:57988 - "GET /CFIDE/componentutils/ HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:57994 - "GET /human.aspx?arg12=infotech HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58022 - "CONNECT www.google.com%3A80 HTTP/1.0" 404 Not Found
+INFO:     139.162.119.196:58038 - "GET /admin.jsp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58054 - "GET /dana-cached/hc/HostCheckerInstaller.osx HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58060 - "GET /evox/about HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58064 - "GET / HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58080 - "GET /webui HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58090 - "GET /localstart.jsp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:57862 - "GET / HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58174 - "GET /localstart.php HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58202 - "GET /geoserver/ HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58186 - "GET /geoserver/index.html HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58206 - "GET /Account/Login HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58216 - "GET /geoserver/web/wicket/bookmarkable/org.geoserver.web.AboutGeoServerPage HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58242 - "GET /cgi-bin/info.cgi HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58266 - "GET /menu.php HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58230 - "GET /magento_version HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58258 - "GET /xml/info.xml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58274 - "GET /ise/img/rm-logo_small.png HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58286 - "GET /api/v1/check-version HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58296 - "GET /dashboard/ HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58312 - "GET /fog/management/index.php?node=client&sub=logininfo HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58338 - "GET /helpdesk/WebObjects/Helpdesk.woa HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58328 - "GET / HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58318 - "GET /localstart.shtml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58350 - "GET /cluster/list.query HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58366 - "GET /apps/zxtm/login.cgi HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58382 - "GET /api/server/version HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58398 - "GET /base.jhtml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58432 - "GET /language/en-GB/en-GB.xml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58446 - "GET /administrator/manifests/files/joomla.xml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58480 - "GET /images/logo.png HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58468 - "GET /versa/login HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58494 - "GET /menu.asp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58496 - "GET /webui/index.html HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58502 - "GET /login.html HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:58508 - "GET /p/login/ HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:39904 - "GET /api/version HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:39910 - "GET /owa/ HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:39914 - "GET /menu.html HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:39926 - "GET /portal/ HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:39938 - "GET /status HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:39956 - "GET /cgi-bin/param.cgi?get_device_conf HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:39940 - "GET /info.asp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:39966 - "GET /lms/db HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:39972 - "GET /home.aspx HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:39968 - "GET /phoenix/favicon.ico HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:39976 - "GET /ext-js/app/common/zld_product_spec.js HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:39992 - "GET /login/login.html HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:39998 - "GET /allversions HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40004 - "GET /versions HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40028 - "GET /owa/ HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40016 - "GET /home.php HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40002 - "GET /r-seenet/index.php HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40038 - "GET /api/vip/i18n/api/v2/translation/products/vRNIUI/versions/1 HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40050 - "GET /c/login HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40058 - "GET /tos/index.php?user/login HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40074 - "GET /assets/png/favicon-abe32304.png HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40060 - "GET /login.aspx HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40092 - "GET /base.shtml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40078 - "GET /WebApp/js/UI_String.js HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40102 - "GET /officescan/console/html/localization.js HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40108 - "GET /officescan/console/cgi/cgiChkMasterPwd.exe HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40120 - "GET /IPCamDesc.xml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40130 - "GET /kylin/ HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40134 - "GET /inicio.asp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40150 - "GET /api/v1.0/environment HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40140 - "GET /cslu/v1/core/conf HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40178 - "GET /App_Themes/Default/Images/favicon.ico HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40160 - "GET /CHANGELOG.txt HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40156 - "GET /config HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40176 - "GET /admin/reports/status HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40190 - "GET /home.cgi HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40214 - "GET /admin/reports/updates HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40230 - "GET /javascript/validation/OEM.js HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40200 - "GET /pom.xml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40272 - "GET /menu.shtml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40246 - "GET /webportal.cgi HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40258 - "GET /build.gradle HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40282 - "GET /workplace/home.action HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40286 - "GET /css/eonweb.css HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40298 - "GET /centreon/api/latest/platform/versions HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40288 - "GET /images/logo.gif HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40302 - "GET /pandora_console/ HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40310 - "GET /index.html HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40328 - "GET /css/elfinder.min.css HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40318 - "GET /cgi-bin/authLogin.cgi HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40330 - "GET /api/v3/meta HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40368 - "GET /am_bin/amlogin HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40358 - "GET /geoserver/web/ HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     139.162.119.196:40396 - "GET /readme.txt HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40416 - "GET /api/v1/version HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40408 - "GET /system/version/current HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40422 - "GET /assets/img/favicon.ico HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40436 - "GET /i18n/component/JS HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40438 - "GET /hx/api/about HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40444 - "GET /admin.shtml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40452 - "GET /app/ui/login.jsp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40464 - "GET /login/?next=/ HTTP/1.1" 307 Temporary Redirect
+INFO:     139.162.119.196:40480 - "GET /MagicInfo/config.js HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40482 - "GET /Main_Login.asp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40496 - "GET /plugin/webs_model_cfg.js HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40508 - "GET /main.cgi HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40520 - "GET /themes/admin/default/build/assets/favicon-19fbef86.svg HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40522 - "GET /photo/webapi/query.php?api=SYNO.API.Info&method=query&version=1 HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40536 - "GET /json/login_session HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40530 - "GET /cgi-bin/luci HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40532 - "GET /login?next=/ HTTP/1.1" 405 Method Not Allowed
+INFO:     139.162.119.196:40552 - "GET /rs/application-about HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40562 - "GET /nidp/app/login HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40570 - "GET /menu.jhtml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40586 - "GET /metrics HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40590 - "GET /dashboard/favicon.ico HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40610 - "GET /main/main.html HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40598 - "GET /about HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40640 - "GET /home.jhtml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40662 - "GET /ui/login.action HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40656 - "GET /api/v2/hoverfly/version HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40684 - "GET /login HTTP/1.1" 405 Method Not Allowed
+INFO:     139.162.119.196:40678 - "GET /core/auth/login/ HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40708 - "GET /api/v1/info HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40698 - "GET /admin/config.php HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40722 - "GET /localstart.jhtml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40740 - "GET /api/status HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40726 - "GET /kubepi/fav.png HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40752 - "GET /config_dump HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40764 - "GET /mailinspector/login.php HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40758 - "GET /~login HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40772 - "GET /agc/vicidial.php HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40786 - "GET /admin.pl HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40802 - "GET /index.do HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40798 - "GET /agent/vicidial.php HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40840 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     139.162.119.196:40838 - "GET /public/static/favicon.png HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40828 - "GET /AppsHome.do HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40818 - "GET /system/gwinfo HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40844 - "GET /index.jsp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40854 - "GET /decisioncenter-api/v1/about HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40846 - "GET /jtcgi/wte.pyc HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40860 - "GET /nifi-api/flow/about HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40880 - "GET /index.lua HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40892 - "GET /nifi/ HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40908 - "GET /admin.php HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40912 - "GET /info.htm HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40922 - "GET /assets/favicon.png HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40928 - "GET /cgi-bin/meteobridge.cgi HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40936 - "GET /api-description HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40938 - "GET /v2 HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40942 - "GET /admin.jsa HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40962 - "GET /wp-content/plugins/post-smtp/readme.txt HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40976 - "GET /monitor/index.php/auth/login HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40946 - "GET /sys/en/neoclassic/login/login HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40978 - "GET /management/v1/cluster/state HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40994 - "GET /sap/bc/ui2/flp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41006 - "GET /inicio.cfm HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41018 - "GET /ignite?cmd=version HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41010 - "GET /browser/index.html HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41026 - "GET /help/en_US/Content/utm/utmAdminGuide/WebAdmin.htm HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41038 - "GET /api/v2.0/systeminfo HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41052 - "GET /api/v1/cluster/summary HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41070 - "GET /admin.aspx HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41064 - "GET /cgi-bin/getagent.cgi?type=s HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41078 - "GET /nmc/rss/server HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41104 - "GET /api/system/status HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41094 - "GET /ScadaBR/login.htm HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41106 - "GET /indice.aspx HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41122 - "GET /admin HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41150 - "GET /angular.js HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41128 - "GET /webpages/login.html HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41134 - "GET /download/python/ HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41174 - "GET /sms_mp/.sms_aut?mplist HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41168 - "GET /rest/settings HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41156 - "GET /_matrix/identity/v2 HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41200 - "GET /remote/login HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41208 - "GET /metasys/com/jci/metasys/MetasysProperties.properties HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41186 - "GET /admin.jhtml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41256 - "GET /rustfs/console/version HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41240 - "GET /scripts/languages/en-US.json HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41224 - "GET /UOF/Login.aspx HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41270 - "GET /idexpert/ HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41284 - "GET /inicio.cgi HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41292 - "GET /inicio.aspx HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41298 - "GET /admin.html HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41322 - "GET /main.jsp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41346 - "GET /indice.cfm HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41362 - "GET /home.asp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41382 - "GET /localstart.cgi HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41390 - "GET /inicio.jhtml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41422 - "GET /main.pl HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41438 - "GET /menu.aspx HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:41440 - "GET /admin.asp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40192 - "GET /main.cfm HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40202 - "GET /default.cgi HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40222 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40236 - "GET /start.pl HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40266 - "GET /base.pl HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40284 - "GET /main.php HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40290 - "GET /base.php HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40302 - "GET /default.php HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40326 - "GET /base.jsp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40352 - "GET /main.shtml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40364 - "GET /indice.pl HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40366 - "GET /base.inc HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40380 - "GET /base.html HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40392 - "GET /menu.jsp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40400 - "GET /default.shtml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40418 - "GET /default.asp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40430 - "GET /main.jsa HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40446 - "GET /index.jhtml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40464 - "GET /localstart.asp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40468 - "GET /base.aspx HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40476 - "GET /index.asp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40484 - "GET /start.aspx HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40496 - "GET /localstart.pl HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40524 - "GET /home.shtml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40532 - "GET /start.php HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40562 - "GET /localstart.cfm HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40578 - "GET /default.pl HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40594 - "GET /inicio.php HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40612 - "GET /home.pl HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40624 - "GET /indice.shtml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40630 - "GET /start.cfm HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40638 - "GET /default.jhtml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40658 - "GET /home.cfm HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40674 - "GET /default.aspx HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40710 - "GET /indice.php HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40720 - "GET /indice.asp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40752 - "GET /start.jsa HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40760 - "GET /inicio.shtml HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:40782 - "GET /index.aspx HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:52396 - "GET /index.cgi HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:52428 - "GET /admin.cfm HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:52432 - "GET /base.cfm HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:52444 - "GET /base.jsa HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:52452 - "GET /indice.cgi HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:52478 - "GET /main.asp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:52484 - "GET /admin.cgi HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:52494 - "GET /menu.pl HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:52512 - "GET /indice.jsp HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:52522 - "GET /index.pl HTTP/1.1" 404 Not Found
+INFO:     139.162.119.196:52528 - "GET / HTTP/1.0" 404 Not Found
+INFO:     139.162.119.196:52532 - "GET / HTTP/1.1" 404 Not Found
+INFO:     184.105.247.194:7706 - "GET / HTTP/1.1" 404 Not Found
+INFO:     184.105.247.214:25149 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     184.105.247.226:50787 - "CONNECT www.shadowserver.org%3A443 HTTP/1.1" 404 Not Found
+INFO:     45.79.207.129:53760 - "GET / HTTP/1.1" 404 Not Found
+INFO:     85.217.140.3:39188 - "GET / HTTP/1.1" 404 Not Found
+INFO:     213.209.159.16:30855 - "CONNECT ipinfo.io%3A443 HTTP/1.1" 404 Not Found
+INFO:     213.209.159.19:54453 - "CONNECT ipinfo.io%3A443 HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.79.207.111:51056 - "GET / HTTP/1.1" 404 Not Found
+INFO:     172.236.127.133:48498 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.79.181.104:7572 - "GET / HTTP/1.1" 404 Not Found
+INFO:     66.228.53.78:25600 - "GET / HTTP/1.1" 404 Not Found
+INFO:     67.213.118.179:57214 - "GET /api/run-casbin-command?language=exec&args=%5B%22enforce%22%2C%22-m%22%2C%22%5Brequest_definition%5D%5Cnr%20%3D%20sub%2C%20obj%2C%20act%5Cn%5Cn%5Bpolicy_definition%5D%5Cnp%20%3D%20sub%2C%20obj%2C%20act%5Cn%5Cn%5Brole_definition%5D%5Cng%20%3D%20_%2C%20_%5Cn%5Cn%5Bpolicy_effect%5D%5Cne%20%3D%20some(where%20(p.eft%20%3D%3D%20allow))%5Cn%5Cn%5Bmatchers%5D%5Cnm%20%3D%20r.sub%20%3D%3D%20p.sub%22%2C%22-p%22%2C%22p%2C%20x%2C%20x%2C%20x%22%2C%22sh%22%2C%22-c%22%2C%22id%22%5D&t=2026-03-30T16%3A12%3A50Z&m=1191e3dce3682e9382680387ffe783bb87cd213a48f4f1fa6c10644d039f4dc6 HTTP/1.1" 404 Not Found
+INFO:     67.213.118.179:12894 - "GET /api/run-casbin-command?language=go&args=%5B%22enforce%22%2C%22-m%22%2C%22%5Brequest_definition%5D%5Cnr%20%3D%20sub%2C%20obj%2C%20act%5Cn%5Cn%5Bpolicy_definition%5D%5Cnp%20%3D%20sub%2C%20obj%2C%20act%5Cn%5Cn%5Brole_definition%5D%5Cng%20%3D%20_%2C%20_%5Cn%5Cn%5Bpolicy_effect%5D%5Cne%20%3D%20some(where%20(p.eft%20%3D%3D%20allow))%5Cn%5Cn%5Bmatchers%5D%5Cnm%20%3D%20r.sub%20%3D%3D%20p.sub%22%2C%22-p%22%2C%22p%2C%20x%2C%20x%2C%20x%22%2C%22x%22%2C%22x%22%2C%22x%22%5D&t=2026-03-30T16%3A28%3A31Z&m=527865e5feec73c7840b9ea0aa8894154effd33a5c364511cea520e0f06ba5ae HTTP/1.1" 404 Not Found
+INFO:     67.213.118.179:12926 - "GET /api/get-all-objects?userId=built-in/admin HTTP/1.1" 404 Not Found
+INFO:     67.213.118.179:34884 - "POST /api/upload-resource?owner=built-in&user=probe&fullFilePath=/probe/nuclei-check.txt&provider=provider_storage_built-in-1 HTTP/1.1" 404 Not Found
+INFO:     67.213.118.179:34892 - "POST /api/upload-resource?owner=built-in&user=probe&fullFilePath=/probe/nuclei-check.txt&provider=local HTTP/1.1" 404 Not Found
+INFO:     67.213.118.179:34898 - "POST /api/upload-resource?owner=built-in&user=probe&fullFilePath=/probe/nuclei-check.txt&provider=storage HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:44740 - "GET / HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:44752 - "GET / HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:44768 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:44782 - "GET /.env.local HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:44796 - "GET /.env.production HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:44804 - "GET /.env.development HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:44818 - "GET /.env.dev HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:44832 - "GET /.env.prod HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:44838 - "GET /.env.test HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:44846 - "GET /.env.staging HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:44858 - "GET /.env.backup HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:56416 - "GET /.env.save HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:56502 - "GET /.env.old HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:56596 - "GET /.env.bak HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:56686 - "GET /.env.tmp HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:56784 - "GET /.env.swp HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:56888 - "GET /.env~ HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:56980 - "GET /.env.example HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:57086 - "GET /.env.sample HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:57212 - "GET /.env.dist HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:57280 - "GET /.env.template HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:57350 - "GET /.env.production.local HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:57442 - "GET /.env.development.local HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:57528 - "GET /.env.test.local HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:57592 - "GET /.envrc HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:57696 - "GET /.flaskenv HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:57756 - "GET /env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:57798 - "GET /env.js HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:57844 - "GET /env.json HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:38106 - "GET /app/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:38134 - "GET /src/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:38152 - "GET /config/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:38172 - "GET /backend/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:38214 - "GET /frontend/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:38248 - "GET /api/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:38296 - "GET /server/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:38316 - "GET /client/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:38352 - "GET /web/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:38388 - "GET /public/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:38414 - "GET /private/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:38426 - "GET /var/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:38454 - "GET /docker-compose.yml HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:38476 - "GET /docker-compose.yaml HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:38504 - "GET /docker-compose.override.yml HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:38522 - "GET /docker-compose.dev.yml HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:38540 - "GET /docker-compose.prod.yml HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:38578 - "GET /config.js HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:40372 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:40380 - "GET /settings.js HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:40388 - "GET /settings.json HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:40404 - "GET /secrets.json HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:40412 - "GET /credentials.json HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:40426 - "GET /app.js HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:40432 - "GET /main.js HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:53596 - "GET / HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:53604 - "GET / HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:53610 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:53612 - "GET /.env.local HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:53624 - "GET /.env.production HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:53626 - "GET /.env.development HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:53632 - "GET /.env.dev HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:53634 - "GET /.env.prod HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:53640 - "GET /.env.test HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:53650 - "GET /.env.staging HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:53658 - "GET /.env.backup HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:53662 - "GET /.env.save HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:53666 - "GET /.env.old HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:53680 - "GET /.env.bak HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:53686 - "GET /.env.tmp HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54696 - "GET /.env.swp HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54702 - "GET /.env~ HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54718 - "GET /.env.example HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54734 - "GET /.env.sample HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54744 - "GET /.env.dist HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54756 - "GET /.env.template HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54764 - "GET /.env.production.local HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54766 - "GET /.env.development.local HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54774 - "GET /.env.test.local HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54776 - "GET /.envrc HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54782 - "GET /.flaskenv HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54798 - "GET /env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54800 - "GET /env.js HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54816 - "GET /env.json HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54820 - "GET /app/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54834 - "GET /src/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54844 - "GET /config/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54848 - "GET /backend/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54852 - "GET /frontend/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54866 - "GET /api/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:54872 - "GET /server/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:47688 - "GET /client/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:47722 - "GET /web/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:47752 - "GET /public/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:47778 - "GET /private/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:47814 - "GET /var/.env HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:47854 - "GET /docker-compose.yml HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:47892 - "GET /docker-compose.yaml HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:47926 - "GET /docker-compose.override.yml HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:47948 - "GET /docker-compose.dev.yml HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:47976 - "GET /docker-compose.prod.yml HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:48030 - "GET /config.js HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:48058 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:48104 - "GET /settings.js HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:48126 - "GET /settings.json HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:48164 - "GET /secrets.json HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:48200 - "GET /credentials.json HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:48240 - "GET /app.js HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:48274 - "GET /main.js HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:48312 - "GET /index.js HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:48350 - "GET /server.js HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:50900 - "GET /bundle.js HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:50910 - "GET /app.bundle.js HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:50914 - "GET /main.bundle.js HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:50924 - "GET /vendor.js HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:50932 - "GET /chunk.js HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:50940 - "GET /static/js/main.js HTTP/1.1" 404 Not Found
+INFO:     3.81.169.21:50942 - "GET /static/js/app.js HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     85.11.183.27:51778 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.97:32954 - "GET / HTTP/1.1" 404 Not Found
+INFO:     66.132.172.97:32956 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.97:30122 - "GET /wiki HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     172.238.96.204:35272 - "GET / HTTP/1.1" 404 Not Found
+INFO:     172.238.96.204:35288 - "GET /login HTTP/1.1" 405 Method Not Allowed
+INFO:     172.238.96.204:35292 - "GET /AGENTS.md HTTP/1.1" 404 Not Found
+INFO:     205.210.31.169:65514 - "GET / HTTP/1.1" 404 Not Found
+INFO:     159.223.130.114:39308 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     176.65.149.215:19048 - "CONNECT google.com%3A443 HTTP/1.1" 404 Not Found
+INFO:     198.235.24.151:64030 - "GET / HTTP/1.1" 404 Not Found
+INFO:     185.247.137.133:41053 - "GET / HTTP/1.1" 404 Not Found
+INFO:     193.32.162.28:34504 - "POST / HTTP/1.1" 404 Not Found
+INFO:     193.32.162.28:34590 - "POST /_next HTTP/1.1" 404 Not Found
+INFO:     193.32.162.28:34626 - "POST /api HTTP/1.1" 404 Not Found
+INFO:     193.32.162.28:34638 - "POST /_next/server HTTP/1.1" 404 Not Found
+INFO:     193.32.162.28:34652 - "POST /app HTTP/1.1" 404 Not Found
+INFO:     193.32.162.28:34666 - "POST /api/route HTTP/1.1" 404 Not Found
+INFO:     206.189.136.231:57796 - "GET / HTTP/1.1" 404 Not Found
+INFO:     206.189.136.231:57812 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     64.62.156.80:46026 - "GET / HTTP/1.1" 404 Not Found
+INFO:     64.62.156.86:29153 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     64.62.156.83:6933 - "GET http%3A//api.ipify.org/?format=json HTTP/1.1" 404 Not Found
+INFO:     64.62.156.87:43363 - "CONNECT www.shadowserver.org%3A443 HTTP/1.1" 404 Not Found
+INFO:     18.218.118.203:50366 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     18.218.118.203:37352 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     198.235.24.13:64890 - "GET /metrics HTTP/1.1" 404 Not Found
+INFO:     45.79.207.252:53111 - "GET / HTTP/1.1" 404 Not Found
+INFO:     205.210.31.221:57988 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     213.209.159.16:16463 - "CONNECT ipinfo.io%3A443 HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     213.209.159.16:44037 - "CONNECT ipinfo.io%3A443 HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     45.79.211.97:54364 - "GET / HTTP/1.1" 404 Not Found
+INFO:     66.228.53.78:7440 - "GET / HTTP/1.1" 404 Not Found
+INFO:     66.175.213.4:59440 - "GET / HTTP/1.1" 404 Not Found
+INFO:     198.235.24.27:62152 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.188:44740 - "GET / HTTP/1.1" 404 Not Found
+INFO:     66.132.172.188:27530 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.188:30460 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     147.185.132.195:58262 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     194.195.252.39:36640 - "GET / HTTP/1.1" 404 Not Found
+INFO:     194.195.252.39:36650 - "GET /login HTTP/1.1" 405 Method Not Allowed
+INFO:     194.195.252.39:36654 - "GET /AGENTS.md HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     93.123.109.222:60028 - "GET /./doc/page/login.asp HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     85.11.183.19:47900 - "GET / HTTP/1.1" 404 Not Found
+INFO:     18.218.118.203:43580 - "GET / HTTP/1.1" 404 Not Found
+INFO:     18.218.118.203:50220 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.156.129.132:41402 - "GET / HTTP/1.1" 404 Not Found
+INFO:     106.75.137.178:52838 - "POST /token HTTP/1.1" 404 Not Found
+INFO:     35.209.217.9:41150 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     85.217.140.41:59268 - "GET / HTTP/1.1" 404 Not Found
+INFO:     185.93.89.193:6689 - "CONNECT proxy.proxiesfood.com%3A443 HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     185.93.89.190:5659 - "CONNECT proxy.proxiesfood.com%3A443 HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     172.232.142.222:54896 - "GET / HTTP/1.1" 404 Not Found
+INFO:     172.232.142.222:54908 - "GET /login HTTP/1.1" 405 Method Not Allowed
+INFO:     172.232.142.222:54912 - "GET /AGENTS.md HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     100.53.22.42:62894 - "GET /.circleci/config.yml HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:62898 - "GET /.ssh/id_rsa HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:62914 - "GET /js/env.js HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:62916 - "GET /assets/main.js HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:62924 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:62928 - "GET /.env~ HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42532 - "GET /root/.vultr-cli.yaml HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42536 - "GET /services/.env HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42544 - "GET /web.config HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42550 - "GET /config/production.json HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42552 - "GET /api/.env HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42562 - "GET /api/.env.local HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42574 - "GET /proc/self/environ HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42590 - "GET /root/.config/gcloud/properties HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42594 - "GET /wp-config.php.swp HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42610 - "GET /appsettings.Production.json HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42616 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42628 - "GET /save/.env HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42632 - "GET /azure-credentials.json HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42642 - "GET /config/gcp.json HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42652 - "GET /api/settings HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42668 - "GET /kubeconfig HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42674 - "GET /dump/.env HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42686 - "GET /_next/static/chunks/main.js HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42692 - "GET /old/.env HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42700 - "GET /test/.env HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:42712 - "GET /backups/.env HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55502 - "GET /monorepo/.env HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55508 - "GET /.github/workflows/main.yml HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55510 - "GET /README.md HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55522 - "GET /.envrc HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55528 - "GET /Procfile HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55534 - "GET /config/master.key HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55536 - "GET /home/ubuntu/.streamlit/secrets.toml HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55548 - "GET /config/.env.local HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55552 - "GET /.env.previous HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55556 - "GET /project/.env HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55568 - "GET /.env.orig HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55576 - "GET /.env.dist HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55578 - "GET /assets/app.js HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55582 - "GET /kubeconfig.yaml HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55596 - "GET /hcloud.yaml HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55598 - "GET /wp-config.php~ HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55602 - "GET /env HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55614 - "GET /instance/config.py HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55626 - "GET /var/.env HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55638 - "GET /k8s/configmap.yaml HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:55644 - "GET /cms/.env HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:65364 - "GET /Dockerfile HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:65374 - "GET /debug/pprof HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:65378 - "GET /build/bundle.js HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:65392 - "GET /config/custom-environment-variables.json HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:65394 - "GET /config.toml HTTP/1.1" 404 Not Found
+INFO:     100.53.22.42:65410 - "GET /pyproject.toml HTTP/1.1" 404 Not Found
+INFO:     176.65.148.81:50016 - "CONNECT cfdump.packetsdatabase.com%3A443 HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     134.209.244.59:6922 - "GET / HTTP/1.1" 404 Not Found
+INFO:     207.154.236.153:1156 - "GET /query?q=SHOW+DIAGNOSTICS HTTP/1.1" 404 Not Found
+INFO:     207.154.236.153:1152 - "GET /solr/admin/info/system HTTP/1.1" 404 Not Found
+INFO:     207.154.236.153:1158 - "GET /solr/admin/cores?action=STATUS&wt=json HTTP/1.1" 404 Not Found
+INFO:     128.199.164.57:58860 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     93.123.109.115:46538 - "GET / HTTP/1.1" 404 Not Found
+INFO:     93.123.109.115:46538 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.213:40692 - "GET / HTTP/1.1" 404 Not Found
+INFO:     66.132.172.213:11860 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.213:61638 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     198.235.24.219:61278 - "GET / HTTP/1.1" 404 Not Found
+INFO:     198.235.24.34:57434 - "GET / HTTP/1.1" 404 Not Found
+INFO:     167.99.186.220:36120 - "GET / HTTP/1.1" 404 Not Found
+INFO:     167.99.186.220:36124 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:49830 - "POST / HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:49840 - "POST /_next HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:49852 - "POST /api HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:49856 - "POST /_next/server HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:49864 - "POST /app HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:49870 - "POST /api/route HTTP/1.1" 404 Not Found
+INFO:     18.232.187.118:48262 - "GET /anthropic/v1/models HTTP/1.1" 404 Not Found
+INFO:     18.232.187.118:48262 - "GET /anthropic/v1/models HTTP/1.1" 404 Not Found
+INFO:     18.232.187.118:48264 - "GET /anthropic/v1/models HTTP/1.1" 404 Not Found
+INFO:     18.232.187.118:48264 - "GET /anthropic/v1/models HTTP/1.1" 404 Not Found
+INFO:     18.232.187.118:48264 - "GET /anthropic/v1/models HTTP/1.1" 404 Not Found
+INFO:     18.232.187.118:48264 - "GET /anthropic/v1/models HTTP/1.1" 404 Not Found
+INFO:     18.232.187.118:48276 - "GET /anthropic/v1/models HTTP/1.1" 404 Not Found
+INFO:     18.232.187.118:48276 - "GET /anthropic/v1/models HTTP/1.1" 404 Not Found
+INFO:     65.49.1.94:22602 - "GET / HTTP/1.1" 404 Not Found
+INFO:     65.49.1.105:48191 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     65.49.1.100:44005 - "GET http%3A//api.ipify.org/?format=json HTTP/1.1" 404 Not Found
+INFO:     65.49.1.96:56379 - "CONNECT www.shadowserver.org%3A443 HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     205.210.31.134:61670 - "GET /metrics HTTP/1.1" 404 Not Found
+INFO:     199.45.155.64:38818 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.155.64:43178 - "GET / HTTP/1.1" 404 Not Found
+INFO:     199.45.155.64:43180 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.155.64:43206 - "GET /security.txt HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     20.163.15.93:57858 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     3.132.26.232:44290 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     198.235.24.141:62316 - "GET /metrics HTTP/1.1" 404 Not Found
+INFO:     172.104.210.105:33932 - "GET / HTTP/1.1" 404 Not Found
+INFO:     205.210.31.30:62308 - "GET /metrics HTTP/1.1" 404 Not Found
+INFO:     45.142.154.112:39976 - "GET /api/v2/heartbeat HTTP/1.1" 404 Not Found
+INFO:     45.142.154.112:40002 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.142.154.112:40068 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.142.154.112:40114 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     66.228.53.4:7300 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.33.14.197:46914 - "GET / HTTP/1.1" 404 Not Found
+INFO:     172.236.228.198:61112 - "GET / HTTP/1.1" 404 Not Found
+INFO:     198.235.24.139:57506 - "GET /metrics HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     94.231.206.37:39313 - "GET / HTTP/1.1" 404 Not Found
+INFO:     94.231.206.32:33817 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     172.104.11.34:55488 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     130.12.180.52:50078 - "CONNECT api.ipify.org%3A443 HTTP/1.1" 404 Not Found
+INFO:     130.12.180.52:50084 - "CONNECT api.ipify.org%3A443 HTTP/1.1" 404 Not Found
+INFO:     130.12.180.52:43044 - "CONNECT api.ipify.org%3A443 HTTP/1.1" 404 Not Found
+INFO:     130.12.180.52:43060 - "CONNECT api.ipify.org%3A443 HTTP/1.1" 404 Not Found
+INFO:     130.12.180.52:43072 - "CONNECT api.ipify.org%3A443 HTTP/1.1" 404 Not Found
+INFO:     130.12.180.52:35368 - "CONNECT api.ipify.org%3A443 HTTP/1.1" 404 Not Found
+INFO:     130.12.180.52:35380 - "CONNECT api.ipify.org%3A443 HTTP/1.1" 404 Not Found
+INFO:     130.12.180.52:35384 - "CONNECT api.ipify.org%3A443 HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     45.205.1.26:52636 - "POST / HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:52646 - "POST /_next HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:52660 - "POST /api HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:52672 - "POST /_next/server HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:60564 - "POST /app HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:60576 - "POST /api/route HTTP/1.1" 404 Not Found
+INFO:     93.123.109.222:60558 - "GET /doc/index.html HTTP/1.1" 404 Not Found
+INFO:     205.210.31.132:59986 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     216.218.206.69:23488 - "GET / HTTP/1.1" 404 Not Found
+INFO:     216.218.206.73:41361 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     216.218.206.77:55341 - "GET http%3A//api.ipify.org/?format=json HTTP/1.1" 404 Not Found
+INFO:     216.218.206.101:25797 - "CONNECT www.shadowserver.org%3A443 HTTP/1.1" 404 Not Found
+INFO:     205.210.31.217:62870 - "GET / HTTP/1.1" 404 Not Found
+INFO:     198.235.24.204:57916 - "GET /metrics HTTP/1.1" 404 Not Found
+INFO:     205.210.31.29:61232 - "GET / HTTP/1.1" 404 Not Found
+INFO:     223.233.82.64:31707 - "OPTIONS /login HTTP/1.1" 200 OK
+INFO:     223.233.82.64:31707 - "POST /login HTTP/1.1" 200 OK
+INFO:     223.233.82.64:31707 - "GET /history/adminid HTTP/1.1" 200 OK
+INFO:     3.130.168.2:34132 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     3.130.168.2:46594 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     3.130.168.2:46484 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     3.130.168.2:49200 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     195.184.76.180:35801 - "GET / HTTP/1.1" 404 Not Found
+INFO:     91.230.168.129:47181 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     45.156.128.45:47314 - "GET / HTTP/1.1" 404 Not Found
+INFO:     60.191.125.35:33792 - "HEAD http%3A//112.124.42.80%3A63435/ HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.186.197:18572 - "GET / HTTP/1.1" 404 Not Found
+INFO:     66.132.186.197:18580 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.186.197:16210 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     164.92.205.221:39948 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     198.235.24.179:63164 - "GET / HTTP/1.1" 404 Not Found
+INFO:     185.247.137.101:50151 - "GET / HTTP/1.1" 404 Not Found
+INFO:     212.73.148.16:46100 - "GET / HTTP/1.1" 404 Not Found
+INFO:     134.209.56.54:35638 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     85.11.183.23:49788 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:45004 - "POST / HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:45012 - "POST /_next HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:45028 - "POST /api HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:45040 - "POST /_next/server HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:45052 - "POST /app HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:45060 - "POST /api/route HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     45.82.78.118:58440 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.131.155.110:50718 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     64.62.197.2:40702 - "GET / HTTP/1.1" 404 Not Found
+INFO:     64.62.197.12:20439 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     64.62.197.4:23951 - "GET http%3A//api.ipify.org/?format=json HTTP/1.1" 404 Not Found
+INFO:     64.62.197.2:52577 - "CONNECT www.shadowserver.org%3A443 HTTP/1.1" 404 Not Found
+INFO:     205.210.31.72:64882 - "GET / HTTP/1.1" 404 Not Found
+INFO:     194.88.98.82:18461 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     205.210.31.79:62410 - "GET /metrics HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.108:63284 - "GET / HTTP/1.1" 404 Not Found
+INFO:     66.132.172.108:63318 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.108:56696 - "GET /wiki HTTP/1.1" 404 Not Found
+INFO:     80.94.95.169:20758 - "GET /../../../../../../etc/passwd HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     194.164.107.5:53146 - "GET / HTTP/1.1" 404 Not Found
+INFO:     194.164.107.5:55800 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     205.210.31.33:61368 - "GET / HTTP/1.1" 404 Not Found
+INFO:     193.176.31.147:40711 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:35060 - "POST / HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:35064 - "POST /_next HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:35078 - "POST /api HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:35090 - "POST /_next/server HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:35102 - "POST /app HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:35116 - "POST /api/route HTTP/1.1" 404 Not Found
+INFO:     193.176.31.158:37097 - "GET / HTTP/1.1" 404 Not Found
+INFO:     66.132.172.190:51996 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.190:37648 - "GET / HTTP/1.1" 404 Not Found
+INFO:     66.132.172.190:37654 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     66.132.172.190:47856 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     64.62.156.24:18332 - "GET / HTTP/1.1" 404 Not Found
+INFO:     64.62.156.33:30165 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     64.62.156.36:48711 - "GET http%3A//api.ipify.org/?format=json HTTP/1.1" 404 Not Found
+INFO:     64.62.156.32:35585 - "CONNECT www.shadowserver.org%3A443 HTTP/1.1" 404 Not Found
+INFO:     205.210.31.110:58400 - "GET / HTTP/1.1" 404 Not Found
+INFO:     198.235.24.13:63826 - "GET / HTTP/1.1" 404 Not Found
+INFO:     16.58.56.214:54090 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     16.58.56.214:33208 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     93.123.109.222:45988 - "GET /./doc/page/login.asp HTTP/1.1" 404 Not Found
+INFO:     198.235.24.2:65346 - "GET /metrics HTTP/1.1" 404 Not Found
+INFO:     223.233.84.120:15961 - "OPTIONS /login HTTP/1.1" 200 OK
+INFO:     223.233.84.120:15961 - "POST /login HTTP/1.1" 200 OK
+INFO:     223.233.84.120:15961 - "GET /history/adminid HTTP/1.1" 200 OK
+INFO:     139.59.164.41:35242 - "GET / HTTP/1.1" 404 Not Found
+INFO:     139.59.164.41:60556 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:42036 - "POST / HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:57158 - "POST /_next HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:57174 - "POST /api HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:57186 - "POST /_next/server HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:57194 - "POST /app HTTP/1.1" 404 Not Found
+INFO:     45.205.1.26:57206 - "POST /api/route HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     209.38.110.180:36242 - "GET / HTTP/1.1" 404 Not Found
+INFO:     199.45.154.147:33308 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.154.147:36712 - "GET / HTTP/1.1" 404 Not Found
+INFO:     199.45.154.147:36728 - "PRI %2A HTTP/2.0" 404 Not Found
+WARNING:  Invalid HTTP request received.
+WARNING:  Invalid HTTP request received.
+INFO:     199.45.154.147:36736 - "GET /wiki HTTP/1.1" 404 Not Found
+INFO:     185.93.89.190:5917 - "CONNECT proxy.proxiesfood.com%3A443 HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     185.93.89.190:56577 - "CONNECT proxy.proxiesfood.com%3A443 HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     45.79.207.111:59257 - "GET / HTTP/1.1" 404 Not Found
+WARNING:  Invalid HTTP request received.
+INFO:     40.124.173.6:34318 - "GET / HTTP/1.1" 404 Not Found
+INFO:     66.228.53.46:10380 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.56.79.53:50419 - "GET / HTTP/1.1" 404 Not Found
+INFO:     85.217.140.13:54908 - "GET / HTTP/1.1" 404 Not Found
+INFO:     45.156.129.56:48222 - "GET / HTTP/1.1" 404 Not Found
+INFO:     172.236.119.165:11946 - "GET / HTTP/1.1" 404 Not Found
+INFO:     205.210.31.170:63248 - "GET / HTTP/1.1" 404 Not Found
+INFO:     223.233.84.120:31703 - "OPTIONS /login HTTP/1.1" 200 OK
+INFO:     223.233.84.120:31703 - "POST /login HTTP/1.1" 200 OK

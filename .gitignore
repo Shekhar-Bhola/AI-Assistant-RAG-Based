@@ -1,0 +1,11 @@
+cat <<EOF > .gitignore
+# Ignore database internals
+mongodb/
+old_librechat/
+redis/
+vectordb/
+ollama/
+
+# Ignore environment secrets
+.env
+EOF

@@ -1,0 +1,17 @@
+NX Installation Guide
+
+To install NX, follow these steps:
+
+1. Download the NX installer from the official Siemsne website or company SharePoint.
+2. Extract the downloaded files to a local directory.
+3. Run setup.exe as Administrator.
+4. Accept the license agreement.
+5. Choose complete installation.
+6. Click install and wait for the process to finish.
+7. Restart your system after installation.
+
+System Requirements:
+- Windows 10 or 11 (64-bit)
+- Minimum 8GB RAM (16GB recommended)
+- Intel i5 or higher
+- 20GB free disk space
